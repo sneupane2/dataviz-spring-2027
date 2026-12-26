@@ -28,20 +28,16 @@ website:
   title: "Data Analysis & Visualization"
   description: "Use R, ggplot2, and the principles of graphic design to create beautiful and truthful visualizations of data"
   site-url: "https://sneupane2.github.io/dataviz-spring-2027/"
-repo-url: "https://github.com/sneupane2/dataviz-spring-2027"
 
   draft-mode: unlinked
 
-  # Help out the robots
   llms-txt: true
-
 
   favicon: "files/favicon-512.png"
 
-
-  repo-url: "https://github.com/sneupane2/dataviz-8551-sp27"
+  repo-url: "https://github.com/sneupane2/dataviz-spring-2027"
   repo-actions: [source, issue]
-  
+
   page-navigation: true
 
   navbar:

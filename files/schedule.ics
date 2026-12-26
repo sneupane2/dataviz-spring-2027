@@ -1,0 +1,286 @@
+BEGIN:VCALENDAR
+PRODID:ATFutures/calendar
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sp27-1@sneupane2.github.io
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:PMAP 8551/4551: (Session 1) Truth, beauty, and data + R and tidyverse
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/01-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-2@sneupane2.github.io
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:PMAP 8551/4551: (Session 2) Graphic design
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/02-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-3@sneupane2.github.io
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:PMAP 8551/4551: Assignment for session 1 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/01-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-4@sneupane2.github.io
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:PMAP 8551/4551: (Session 3) Mapping data to graphics
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/03-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-5@sneupane2.github.io
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:PMAP 8551/4551: Assignment for session 2 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/02-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-6@sneupane2.github.io
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:PMAP 8551/4551: (Session 4) Amounts and proportions
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/04-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-7@sneupane2.github.io
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:PMAP 8551/4551: Assignment for session 3 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/03-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-8@sneupane2.github.io
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:PMAP 8551/4551: (Session 5) Themes
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/05-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-9@sneupane2.github.io
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:PMAP 8551/4551: Assignment for session 4 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/04-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-10@sneupane2.github.io
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:PMAP 8551/4551: (Session 6) Uncertainty
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/06-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-11@sneupane2.github.io
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:PMAP 8551/4551: Assignment for session 5 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/05-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-12@sneupane2.github.io
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:PMAP 8551/4551: (Session 7) Relationships
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/07-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-13@sneupane2.github.io
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:PMAP 8551/4551: Assignment for session 6 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/06-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-14@sneupane2.github.io
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:PMAP 8551/4551: (Session 8) Comparisons
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/08-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-15@sneupane2.github.io
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:PMAP 8551/4551: Assignment for session 7 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/07-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-16@sneupane2.github.io
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:PMAP 8551/4551: (Session 9) Annotations
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/09-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-17@sneupane2.github.io
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:PMAP 8551/4551: Assignment for session 8 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/08-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-18@sneupane2.github.io
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:PMAP 8551/4551: Mini project 1 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/01-mini-project.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-19@sneupane2.github.io
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:PMAP 8551/4551: Spring break!
+DESCRIPTION:
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-20@sneupane2.github.io
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:PMAP 8551/4551: (Session 10) Enhancing graphics
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/10-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-21@sneupane2.github.io
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:PMAP 8551/4551: Assignment for session 9 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/09-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-22@sneupane2.github.io
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:PMAP 8551/4551: (Session 11) Interactivity
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/11-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-23@sneupane2.github.io
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:PMAP 8551/4551: Assignment for session 10 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/10-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-24@sneupane2.github.io
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:PMAP 8551/4551: (Session 12) Space
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/12-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-25@sneupane2.github.io
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:PMAP 8551/4551: Assignment for session 11 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/11-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-26@sneupane2.github.io
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:PMAP 8551/4551: (Session 13) Time
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/13-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-27@sneupane2.github.io
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:PMAP 8551/4551: Assignment for session 12 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/12-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-28@sneupane2.github.io
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:PMAP 8551/4551: Mini project 2 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/02-mini-project.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-29@sneupane2.github.io
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:PMAP 8551/4551: (Session 14) Text
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/14-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-30@sneupane2.github.io
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:PMAP 8551/4551: Assignment for session 13 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/13-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-31@sneupane2.github.io
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:PMAP 8551/4551: (Session 15) Truth, beauty, and data revisited
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/content/15-content.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-32@sneupane2.github.io
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:PMAP 8551/4551: Assignment for session 14 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/14-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-33@sneupane2.github.io
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:PMAP 8551/4551: Assignment for session 15 due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/15-exercise.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-34@sneupane2.github.io
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:PMAP 8551/4551: Final deadline for #TidyTuesday creation
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/tidy-tuesday.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+BEGIN:VEVENT
+UID:sp27-35@sneupane2.github.io
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:PMAP 8551/4551: Final project due
+DESCRIPTION:https://sneupane2.github.io/dataviz-8551-sp27/assignment/final-project.html
+DTSTAMP:20261211T010038Z
+END:VEVENT
+END:VCALENDAR

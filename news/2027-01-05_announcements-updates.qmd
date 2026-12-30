@@ -6,18 +6,14 @@ aliases:
 categories: [getting started]
 ---
 
-Over the course of the semester, I’ll be sending you lots of updates and announcements and FAQs. 
+Throughout the semester, I’ll be sharing announcements, reminders, updates, and FAQs to help you stay on track.
 
-My philosophy for this class is to let you maintain access to as much content as possible, which is why so little of the the class material is on iCollege. 
+iCollege will be our primary platform for course communication, announcements, assignment submissions, and grades. I may also share helpful resources and FAQs in the News section of the course website.
 
-I will post all these announcements and e-mails at [the "News" section](index.qmd) of the course website. This means that even after you finish the class and lose access to iCollege, and even after you graduate from GSU and lose access to your gsu.edu e-mail address, you’ll still have a searchable archive of messages and FAQs from this class.
+Please check iCollege and your GSU email regularly so you don’t miss important updates.
 
-I’ll let you know when there’s a new item in the news section in a few different ways: 
+Remember to read the syllabus, familiarize yourself with the course website, and set up R and RStudio on your computer. You can also use Posit Cloud if you prefer working in your browser.
 
-1. I’ll post a link to it as an iCollege announcement
-2. I’ll send important course reminders by e-mail
-3. If you use an RSS feed reader (RIP Google Reader), you can subscribe to an RSS feed of the news section. There’s a link at the top of [the news page](index.qmd).
+Most importantly, take care of yourselves! If you encounter difficulties or need additional support throughout the semester, please don’t hesitate to reach out.
 
-Remember to read the syllabus and the rest of the course website, answer the welcome survey, check your course e-mail regularly, and join the Posit.cloud workspace. Also, remember to take care of yourselves! I mean *every word* in [the "Learning during troubled times" section of the syllabus](../syllabus.qmd#learning-in-troubled-times). I will try my hardest to accommodate your needs throughout the semester!
-
-Thanks!
+I’m looking forward to a great semester with you all!
